@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "customplayerspawn",
+  "version": "${version}",
+
+  "name": "CustomPlayerSpawn",
+  "description": "",
+  "authors": [],
+  "contact": {},
+
+  "license": "MIT",
+  "icon": "assets/customplayerspawn/icon.png",
+
+  "environment": "server",
+  "entrypoints": {
+    "fabric-datagen": ["org.ku150.customplayerspawn.client.CustomplayerspawnDataGenerator"],
+    "main": ["org.ku150.customplayerspawn.Customplayerspawn"]
+  },
+
+  "mixins": [
+    "customplayerspawn.mixins.json"
+    ,{
+      "config": "customplayerspawn.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
