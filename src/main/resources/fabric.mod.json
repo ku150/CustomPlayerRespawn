@@ -5,7 +5,9 @@
 
   "name": "CustomPlayerSpawn",
   "description": "",
-  "authors": [],
+  "authors": [
+    "ku150"
+  ],
   "contact": {},
 
   "license": "MIT",
@@ -28,6 +30,6 @@
   "depends": {
     "fabricloader": ">=${loader_version}",
     "fabric-api": "*",
-    "minecraft": "${minecraft_version}"
+    "minecraft": "~${minecraft_version}"
   }
 }
